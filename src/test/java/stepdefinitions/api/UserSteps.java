@@ -1,21 +1,22 @@
 package stepdefinitions.api;
 
-import context.TestContext;
-import api.client.UserApiClient;
-import io.cucumber.java.en.When;
+import api.endpoints.UserApi;
+import io.cucumber.java.en.*;
 import io.restassured.response.Response;
+import org.testng.Assert;
 
 public class UserSteps {
 
-    private TestContext context;
+    UserApi userAPI = new UserApi();
+    Response response;
 
-    public UserSteps(TestContext context) {
-        this.context = context;
+    @When("user hits get user API")
+    public void getUser() {
+        response = userAPI.getUserById(1);
     }
 
-    @When("user calls get user api")
-    public void callApi() {
-        Response res = UserApiClient.getUser();
-        context.setResponse(res);
+    @Then("status code should be {int}")
+    public void validateStatus(int code) {
+        Assert.assertEquals(response.getStatusCode(), code);
     }
 }

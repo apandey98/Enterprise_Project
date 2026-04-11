@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="Maven: io.cucumber:cucumber-testng:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-testng/7.15.0/cucumber-testng-7.15.0.jar" />
+  </library>
+  <library name="Maven: org.apache.groovy:groovy:4.0.16">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar" />
+  </library>
+  <library name="Maven: commons-logging:commons-logging:1.2">
+    <archive path="C:/Users/sunda/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-chrome-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.20.0/selenium-chrome-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: org.ccil.cowan.tagsoup:tagsoup:1.2.1">
+    <archive path="C:/Users/sunda/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-manager:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.20.0/selenium-manager-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.qameta.allure:allure-model:2.25.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/qameta/allure/allure-model/2.25.0/allure-model-2.25.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-devtools-v85:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.20.0/selenium-devtools-v85-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.github.bonigarcia:webdrivermanager:5.7.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar" />
+  </library>
+  <library name="Maven: dev.failsafe:failsafe:3.3.2">
+    <archive path="C:/Users/sunda/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar" />
+  </library>
+  <library name="Maven: com.github.docker-java:docker-java-api:3.3.5">
+    <archive path="C:/Users/sunda/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar" />
+  </library>
+  <library name="Maven: com.google.guava:failureaccess:1.0.2">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar" />
+  </library>
+  <library name="Maven: org.bouncycastle:bcpkix-jdk18on:1.76">
+    <archive path="C:/Users/sunda/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar" />
+  </library>
+  <library name="Maven: com.google.errorprone:error_prone_annotations:2.26.1">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/errorprone/error_prone_annotations/2.26.1/error_prone_annotations-2.26.1.jar" />
+  </library>
+  <library name="Maven: com.github.docker-java:docker-java-transport-httpclient5:3.3.5">
+    <archive path="C:/Users/sunda/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-context:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-context/1.37.0/opentelemetry-context-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.apache.commons:commons-lang3:3.14.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk-extension-autoconfigure:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.37.0/opentelemetry-sdk-extension-autoconfigure-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.apache.httpcomponents.core5:httpcore5:5.2">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk-metrics:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.37.0/opentelemetry-sdk-metrics-1.37.0.jar" />
+  </library>
+  <library name="Maven: io.rest-assured:json-path:5.4.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar" />
+  </library>
+  <library name="Maven: org.apache.commons:commons-exec:1.4.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar" />
+  </library>
+  <library name="Maven: org.slf4j:slf4j-api:1.7.36">
+    <archive path="C:/Users/sunda/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-core:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-core/7.15.0/cucumber-core-7.15.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:tag-expressions:6.0.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/tag-expressions/6.0.0/tag-expressions-6.0.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:docstring:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/docstring/7.15.0/docstring-7.15.0.jar" />
+  </library>
+  <library name="Maven: org.apiguardian:apiguardian-api:1.1.2">
+    <archive path="C:/Users/sunda/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar" />
+  </library>
+  <library name="Maven: io.rest-assured:rest-assured:5.4.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar" />
+  </library>
+  <library name="Maven: org.apache.httpcomponents:httpcore:4.4.13">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-api:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-api/4.20.0/selenium-api-4.20.0.jar" />
+  </library>
+  <library name="Maven: org.hamcrest:hamcrest:2.2">
+    <archive path="C:/Users/sunda/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-json:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-json/4.20.0/selenium-json-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.qameta.allure:allure-java-commons:2.25.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/qameta/allure/allure-java-commons/2.25.0/allure-java-commons-2.25.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-devtools-v124:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v124/4.20.0/selenium-devtools-v124-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:gherkin:26.2.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-http:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-http/4.20.0/selenium-http-4.20.0.jar" />
+  </library>
+  <library name="Maven: com.github.docker-java:docker-java-core:3.3.5">
+    <archive path="C:/Users/sunda/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar" />
+  </library>
+  <library name="Maven: com.google.guava:guava:33.1.0-jre">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/guava/guava/33.1.0-jre/guava-33.1.0-jre.jar" />
+  </library>
+  <library name="Maven: com.fasterxml.jackson.core:jackson-core:2.10.3">
+    <archive path="C:/Users/sunda/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar" />
+  </library>
+  <library name="Maven: org.checkerframework:checker-qual:3.42.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar" />
+  </library>
+  <library name="Maven: org.slf4j:jcl-over-slf4j:1.7.30">
+    <archive path="C:/Users/sunda/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-api:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-api/1.37.0/opentelemetry-api-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.brotli:dec:0.1.2">
+    <archive path="C:/Users/sunda/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk-extension-autoconfigure-spi:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.37.0/opentelemetry-sdk-extension-autoconfigure-spi-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.apache.httpcomponents.client5:httpclient5:5.2.1">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.37.0/opentelemetry-sdk-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.apache.logging.log4j:log4j-core:2.22.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.0/log4j-core-2.22.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-os:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-os/4.20.0/selenium-os-4.20.0.jar" />
+  </library>
+  <library name="Maven: org.testng:testng:7.9.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-java:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-java/7.15.0/cucumber-java-7.15.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:messages:22.0.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-plugin:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-plugin/7.15.0/cucumber-plugin-7.15.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:ci-environment:10.0.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/ci-environment/10.0.0/ci-environment-10.0.0.jar" />
+  </library>
+  <library name="Maven: org.picocontainer:picocontainer:2.15">
+    <archive path="C:/Users/sunda/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar" />
+  </library>
+  <library name="Maven: org.apache.httpcomponents:httpmime:4.5.13">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar" />
+  </library>
+  <library name="Maven: io.qameta.allure:allure-cucumber7-jvm:2.25.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/qameta/allure/allure-cucumber7-jvm/2.25.0/allure-cucumber7-jvm-2.25.0.jar" />
+  </library>
+  <library name="Maven: com.fasterxml.jackson.core:jackson-databind:2.10.3">
+    <archive path="C:/Users/sunda/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar" />
+  </library>
+  <library name="Maven: org.apache.logging.log4j:log4j-api:2.22.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.0/log4j-api-2.22.0.jar" />
+  </library>
+  <library name="Maven: org.apache.commons:commons-compress:1.26.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-ie-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.20.0/selenium-ie-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: com.google.code.gson:gson:2.10.1">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar" />
+  </library>
+  <library name="Maven: org.apache.groovy:groovy-json:4.0.16">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-safari-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.20.0/selenium-safari-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:junit-xml-formatter:0.2.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk-trace:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.37.0/opentelemetry-sdk-trace-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-chromium-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.20.0/selenium-chromium-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry.semconv:opentelemetry-semconv:1.25.0-alpha">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk-common:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.37.0/opentelemetry-sdk-common-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-java:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-java/4.20.0/selenium-java-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-gherkin-messages:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.15.0/cucumber-gherkin-messages-7.15.0.jar" />
+  </library>
+  <library name="Maven: com.google.j2objc:j2objc-annotations:3.0.0">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-gherkin:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-gherkin/7.15.0/cucumber-gherkin-7.15.0.jar" />
+  </library>
+  <library name="Maven: io.rest-assured:xml-path:5.4.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar" />
+  </library>
+  <library name="Maven: com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar" />
+  </library>
+  <library name="Maven: io.qameta.allure:allure-test-filter:2.25.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/qameta/allure/allure-test-filter/2.25.0/allure-test-filter-2.25.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:datatable:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/datatable/7.15.0/datatable-7.15.0.jar" />
+  </library>
+  <library name="Maven: com.beust:jcommander:1.82">
+    <archive path="C:/Users/sunda/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar" />
+  </library>
+  <library name="Maven: org.apache.httpcomponents.core5:httpcore5-h2:5.2">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar" />
+  </library>
+  <library name="Maven: io.rest-assured:rest-assured-common:5.4.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar" />
+  </library>
+  <library name="Maven: com.github.docker-java:docker-java:3.3.5">
+    <archive path="C:/Users/sunda/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar" />
+  </library>
+  <library name="Maven: io.qameta.allure:allure-testng:2.25.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/qameta/allure/allure-testng/2.25.0/allure-testng-2.25.0.jar" />
+  </library>
+  <library name="Maven: org.apache.httpcomponents:httpclient:4.5.13">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar" />
+  </library>
+  <library name="Maven: org.bouncycastle:bcutil-jdk18on:1.76">
+    <archive path="C:/Users/sunda/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar" />
+  </library>
+  <library name="Maven: commons-io:commons-io:2.15.1">
+    <archive path="C:/Users/sunda/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar" />
+  </library>
+  <library name="Maven: com.fasterxml.jackson.core:jackson-annotations:2.10.3">
+    <archive path="C:/Users/sunda/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-edge-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.20.0/selenium-edge-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: commons-codec:commons-codec:1.11">
+    <archive path="C:/Users/sunda/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-exporter-logging:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.37.0/opentelemetry-exporter-logging-1.37.0.jar" />
+  </library>
+  <library name="Maven: com.google.auto.service:auto-service-annotations:1.1.1">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar" />
+  </library>
+  <library name="Maven: org.webjars:jquery:3.7.1">
+    <archive path="C:/Users/sunda/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-expressions:17.0.1">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-expressions/17.0.1/cucumber-expressions-17.0.1.jar" />
+  </library>
+  <library name="Maven: com.github.docker-java:docker-java-transport:3.3.5">
+    <archive path="C:/Users/sunda/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar" />
+  </library>
+  <library name="Maven: com.google.code.findbugs:jsr305:3.0.2">
+    <archive path="C:/Users/sunda/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-devtools-v123:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v123/4.20.0/selenium-devtools-v123-4.20.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-firefox-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.20.0/selenium-firefox-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-remote-driver:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.20.0/selenium-remote-driver-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.cucumber:html-formatter:20.4.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-support:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-support/4.20.0/selenium-support-4.20.0.jar" />
+  </library>
+  <library name="Maven: net.bytebuddy:byte-buddy:1.14.14">
+    <archive path="C:/Users/sunda/.m2/repository/net/bytebuddy/byte-buddy/1.14.14/byte-buddy-1.14.14.jar" />
+  </library>
+  <library name="Maven: io.cucumber:cucumber-picocontainer:7.15.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/cucumber/cucumber-picocontainer/7.15.0/cucumber-picocontainer-7.15.0.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-sdk-logs:1.37.0">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.37.0/opentelemetry-sdk-logs-1.37.0.jar" />
+  </library>
+  <library name="Maven: org.seleniumhq.selenium:selenium-devtools-v122:4.20.0">
+    <archive path="C:/Users/sunda/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.20.0/selenium-devtools-v122-4.20.0.jar" />
+  </library>
+  <library name="Maven: io.opentelemetry:opentelemetry-api-incubator:1.37.0-alpha">
+    <archive path="C:/Users/sunda/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.37.0-alpha/opentelemetry-api-incubator-1.37.0-alpha.jar" />
+  </library>
+  <library name="Maven: org.bouncycastle:bcprov-jdk18on:1.76">
+    <archive path="C:/Users/sunda/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar" />
+  </library>
+  <library name="Maven: org.apache.groovy:groovy-xml:4.0.16">
+    <archive path="C:/Users/sunda/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar" />
+  </library>
+  <library name="Maven: net.java.dev.jna:jna:5.13.0">
+    <archive path="C:/Users/sunda/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar" />
+  </library>
+</eclipse-userlibraries>
+
