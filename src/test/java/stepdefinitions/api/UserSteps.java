@@ -1,9 +1,6 @@
 package stepdefinitions.api;
 
-import api.endpoints.UserApi;
-import io.cucumber.java.en.*;
 import io.restassured.response.Response;
-import org.testng.Assert;
 
 public class UserSteps {
 
